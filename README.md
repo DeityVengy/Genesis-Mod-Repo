@@ -1,1 +1,1 @@
-Genesis Mod Repo
+https://genesismodlist.com/install/
